@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock real</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="stylesheet" href="chatgptstyle.css"> -->
+</head>
+
+<body>
+    <div class="clock-card">
+        <div class="title">🕒 Digital Clock</div>
+        <div class="time">
+            <div id="hoursMin">00:00</div>
+            <div class="seconds" id="seconds">00</div>
+            <div class="ampm  " id="ampm">AM</div>
+        </div>
+
+
+        <div class="date" id="dateStr">Loading data ....</div>
+        <div class="controls">
+            <button id="toggleFormat" class="btn small">24-hour</button>
+            <button id="resetBtn" class="btn small">Reset to local</button>
+        </div>
+    </div>
+    <script src="clock.js"></script>
+    <!-- <script src="chatgptclock.js"></script> -->
+</body>
+
+
+</html>
